@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Raw dataset files
+olist_*_dataset.csv
+product_category_name_translation.csv
+merged_sales_data.csv
